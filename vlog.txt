@@ -1,0 +1,400 @@
+09:19:34 #326016 run 50568319455.1: 315s head=0c8f23e9e5564d6849d30b66affd2b079d688aaa dispatched_at=1797930858 verdict_started_at=1797930859 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrecent=5 lintprep=6 indexed=6 lint=15 orderstart=15 orderstop=315 end=315exit 1 
+    slot clean: 44 files, 4 MB, 0 leftover lock/tmp
+    filing order: still waiting after 300s for 1 earlier review(s); retried later
+    Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrecent=5 lintprep=6 indexed=6 lint=15 orderstart=15 orderstop=315 end=315
+09:19:34 #326016 run 50568319455.1: worker failed before a decision, retained for retry
+09:19:42 #326044 run 50569043799.1: 436s head=3c1c627004b217aa60f145f548ffa49ddb91f092 dispatched_at=1797930745 verdict_started_at=1797930746 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=5 lintprep=5 indexed=6 lint=6 orderstart=6 orderunknown=28 reserve=29 premerge=31 gmheadok=32 gmheadfetch=32 gmheadgot=98 gmfilelock=98 gmqueued=98 gmresult=436 gmres=defer end=436exit 1 
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=5 lintprep=5 indexed=6 lint=6 orderstart=6 orderunknown=28 reserve=29 premerge=31 gmheadok=32 gmheadfetch=32 gmheadgot=98 gmfilelock=98 gmqueued=98 gmresult=436 gmres=defer end=436
+09:19:42 #326044 run 50569043799.1: worker failed before a decision, retained for retry
+09:19:42 #326033 run 50568937691.1: 450s head=290bda063475c5e03549ec50cbdfe56162d1071f dispatched_at=1797930731 verdict_started_at=1797930732 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=5 projectedfiles=5 refs=5 decide=5 blobprojected=5 lintlocal=6 lintprep=7 indexed=7 lint=16 orderstart=16 ordersame=94 reserve=97 premerge=100 gmheadok=101 gmheadfetch=101 gmheadgot=226 gmfilelock=226 gmqueued=227 gmresult=450 gmres=defer end=450exit 1 
+    slot clean: 75 files, 5 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=5 projectedfiles=5 refs=5 decide=5 blobprojected=5 lintlocal=6 lintprep=7 indexed=7 lint=16 orderstart=16 ordersame=94 reserve=97 premerge=100 gmheadok=101 gmheadfetch=101 gmheadgot=226 gmfilelock=226 gmqueued=227 gmresult=450 gmres=defer end=450
+09:19:42 #326033 run 50568937691.1: worker failed before a decision, retained for retry
+09:19:45 #326050 run 50569358993.1: 396s head=e587ec165e96213b5007d2379aa3798aa53e5e79 dispatched_at=1797930788 verdict_started_at=1797930789 order_mode=use  Tphases=pr=0 prquery=1 gitreadcontrol=1 headfetchfail=11 refs=61 decide=61 bloblocal=61 lintrecent=62 lintprep=63 indexed=64 lint=72 orderstart=72 orderclear=73 reserve=73 premerge=74 gmheadok=75 gmfilelock=75 gmqueued=76 gmresult=396 gmres=defer end=396exit 1 
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadcontrol=1 headfetchfail=11 refs=61 decide=61 bloblocal=61 lintrecent=62 lintprep=63 indexed=64 lint=72 orderstart=72 orderclear=73 reserve=73 premerge=74 gmheadok=75 gmfilelock=75 gmqueued=76 gmresult=396 gmres=defer end=396
+09:19:45 #326050 run 50569358993.1: worker failed before a decision, retained for retry
+09:19:45 #326020 run 50568538555.1: 482s head=3abfdb2504f9e0ff3f9116ff3d1c156ae3236766 dispatched_at=1797930702 verdict_started_at=1797930703 order_mode=use  Tphases=pr=0 prquery=0 gitreadcontrol=2 headfetchfail=12 refs=19 decide=19 blobapi=19 blobready=20 lintrefapi=24 lintlocal=25 lintprep=27 indexed=27 lint=33 orderstart=33 ordersame=127 reserve=130 premerge=131 gmheadok=132 gmheadfetch=132 gmheadgot=182 gmfilelock=182 gmqueued=182 gmresult=482 gmres=defer end=482exit 1 
+    slot clean: 53 files, 186 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=0 gitreadcontrol=2 headfetchfail=12 refs=19 decide=19 blobapi=19 blobready=20 lintrefapi=24 lintlocal=25 lintprep=27 indexed=27 lint=33 orderstart=33 ordersame=127 reserve=130 premerge=131 gmheadok=132 gmheadfetch=132 gmheadgot=182 gmfilelock=182 gmqueued=182 gmresult=482 gmres=
+09:19:45 #326020 run 50568538555.1: worker failed before a decision, retained for retry
+09:19:45 #326049 run 50569100081.1: 424s head=d0843ecf09c7419ef8a074a11222c638296240bd dispatched_at=1797930760 verdict_started_at=1797930761 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintreuse=6 lintprep=7 indexed=7 lint=16 orderstart=16 orderclear=16 reserve=16 premerge=17 gmheadok=18 gmheadfetch=18 gmheadgot=124 gmfilelock=124 gmqueued=124 gmresult=424 gmres=defer end=424exit 1 
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=3 blobapi=3 blobready=4 lintreuse=6 lintprep=7 indexed=7 lint=16 orderstart=16 orderclear=16 reserve=16 premerge=17 gmheadok=18 gmheadfetch=18 gmheadgot=124 gmfilelock=124 gmqueued=124 gmresult=424 gmres=defer end=424
+09:19:45 #326049 run 50569100081.1: worker failed before a decision, retained for retry
+09:19:46 #326071 run 50569634271.1: 248s head=113d84dde3499f302f2a5d5f74b7d944d36b8b3b dispatched_at=1797930936 verdict_started_at=1797930937 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintlocal=3 lintprep=4 indexed=4 lint=7 orderstart=7 orderclear=7 reserve=7 premerge=9 gmheadok=10 gmheadfetch=10 gmheadgot=108 gmfilelock=108 gmqueued=108 gmresult=248 gmres=defer end=248exit 1 
+    slot clean: 8 files, 3 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintlocal=3 lintprep=4 indexed=4 lint=7 orderstart=7 orderclear=7 reserve=7 premerge=9 gmheadok=10 gmheadfetch=10 gmheadgot=108 gmfilelock=108 gmqueued=108 gmresult=248 gmres=defer end=248
+09:19:46 #326071 run 50569634271.1: worker failed before a decision, retained for retry
+09:19:46 #326029 run 50568797725.1: 456s head=f54f394b98db450cb95c3d39e39c2a14e78e79e9 dispatched_at=1797930729 verdict_started_at=1797930730 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintlocal=4 lintprep=5 indexed=5 lint=14 orderstart=14 orderclear=14 reserve=14 premerge=15 gmheadok=15 gmheadfetch=15 gmheadgot=88 gmfilelock=88 gmqueued=88 gmrefsfetch=177 gmrefsheads=7 gmrefsfail=182 gmlead=275 gmleadreqs=8 gmleadrefs=276 gmmainlocal=277 gmleadlocal=1 gmslotfetch=277 gmslotlimit=60 gmslotfast=1 gmslotgot=285 gmleadslot=7 gmleadgh=0 gmleadfetch=285 gmlead=355 gmleadreqs=9 gmleadrefs=369 gmleadlocal=8 gmleadfile=1 gmleadgh=0 gmghfetch=408 gmghfail=414 gmresult=456 gmres=defer end=456exit 1 
+    git merge (3): how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintlocal=4 lintprep=5 indexed=5 lint=14 orderstart=14 orderclear=14 reserve=14 premerge=15 gmheadok=15 gmheadfetch=15 gmheadgot=88 gmfilelock=88 gmqueued=88 gmrefsfetch=177 gmrefsheads=7 gmrefsfail=
+09:19:46 #326029 run 50568797725.1: worker failed before a decision, retained for retry
+09:19:46 #326007 run 50568315739.1: 327s head=f5217785b545682d09f4cedd07d99455d9ff93ca dispatched_at=1797930858 verdict_started_at=1797930859 order_mode=use  Tphases=pr=0 prquery=1 gitreadprobe=2 headfetchfail=32 refs=41 decide=42 blobapi=42 blobready=42 lintlocal=45 lintprep=45 indexed=46 lint=52 orderstart=52 orderclear=52 reserve=52 premerge=54 gmheadok=54 gmheadfetch=54 gmheadgot=132 gmfilelock=132 gmqueued=132 gmresult=327 gmres=defer end=327exit 1 
+    slot clean: 9 files, 3 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadprobe=2 headfetchfail=32 refs=41 decide=42 blobapi=42 blobready=42 lintlocal=45 lintprep=45 indexed=46 lint=52 orderstart=52 orderclear=52 reserve=52 premerge=54 gmheadok=54 gmheadfetch=54 gmheadgot=132 gmfilelock=132 gmqueued=132 gmresult=327 gmres=defer end=327
+09:19:46 #326007 run 50568315739.1: worker failed before a decision, retained for retry
+09:19:47 #326017 run 50568504417.1: 486s head=5d1377a414b39f0ac048d0e09c7656559c991a8d dispatched_at=1797930700 verdict_started_at=1797930701 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintlocal=5 lintprep=6 indexed=6 lint=7 orderstart=7 ordersame=14 reserve=20 premerge=24 gmheadok=25 gmheadfetch=25 gmheadgot=150 gmfilelock=151 gmqueued=151 gmresult=486 gmres=defer end=486exit 1 
+    slot clean: 70 files, 5 MB, 0 leftover lock/tmp
+    git merge (3): head: confirmed by the API
+    durable group publication not confirmed
+    Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintlocal=5 lintprep=6 indexed=6 lint=7 orderstart=7 ordersame=14 reserve=20 premerge=24 gmheadok=25 gmheadfetch=25 gmheadgot=150 gmfilelock=151 gmqueued=151 gmresult=486 gmres=defer end=486
+09:19:47 #326017 run 50568504417.1: worker failed before a decision, retained for retry
+09:19:53 #334604 run 51019641759.1: 4s head=63fc122f08ea6b09c30bae918616e61efb65da79 dispatched_at=1797931188 verdict_started_at=1797931189 order_mode=use  Tphases=pr=0 gitreadskip=2 refs=2 decide=3 lint=3 end=4exit 0 
+09:20:03 #326031 run 50568885965.1: 130s head=e2121a5852deef14285055ef856b6f5f9f389b95 dispatched_at=1797931072 verdict_started_at=1797931073 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=1 blobprojected=1 lintrefapi=5 lintrecent=5 lintprep=6 indexed=6 lint=14 orderstart=14 ordersame=113 reserve=120 premerge=120 gmheadok=121 gmheadfetch=121 end=130exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=1 blobprojected=1 lintrefapi=5 lintrecent=5 lintprep=6 indexed=6 lint=14 orderstart=14 ordersame=113 reserve=120 premerge=120 gmheadok=121 gmheadfetch=121 end=130
+09:20:03 #326031 run 50568885965.1: worker failed before a decision, retained for retry
+09:20:04 #326010 run 50568316249.1: 344s head=0b84092f75ebc646971aedc8888a30cfa1b207ac dispatched_at=1797930858 verdict_started_at=1797930859 order_mode=use  Tphases=pr=0 prquery=1 gitreadcontrol=3 headfetchfail=33 pathverified=33 projectedfiles=33 refs=33 decide=33 blobprojected=33 lintrecent=35 lintprep=35 indexed=35 lint=41 orderstart=41 ordersame=327 postorderonmain=331 premerge=331 end=344exit 0 already on main
+09:20:04 #326032 run 50568734026.1: 131s head=c5fa8a509f79641dd4323bad1c579ec385e74113 dispatched_at=1797931072 verdict_started_at=1797931073 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=1 blobprojected=1 lintrefapi=5 lintrecent=5 lintprep=6 indexed=6 lint=14 orderstart=14 ordersame=130 end=131exit 1 
+    slot clean: 8 files, 3 MB, 0 leftover lock/tmp
+    waiting for an older checked writer on proofs/mo-176907.lean
+    Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=1 blobprojected=1 lintrefapi=5 lintrecent=5 lintprep=6 indexed=6 lint=14 orderstart=14 ordersame=130 end=131
+09:20:04 #326032 run 50568734026.1: worker failed before a decision, retained for retry
+09:20:04 #326036 run 50568962466.1: 122s head=19e0bd2430707a8bab7ea6e49c0d5882bbcfccc9 dispatched_at=1797931081 verdict_started_at=1797931082 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=12 orderstart=12 ordersame=108 postorderonmain=115 premerge=115 end=122exit 0 already on main
+09:20:09 #334612 run 51020422863.1: 5s head=ed911e4d65a5561b650d0a54f38a002b36d7bb2e dispatched_at=1797931203 verdict_started_at=1797931204 order_mode=use  Tphases=pr=0 gitreadskip=2 refs=3 decide=3 lint=3 end=5exit 0 
+09:20:38 #326033 run 50568937691.1: 28s head=290bda063475c5e03549ec50cbdfe56162d1071f dispatched_at=1797931210 verdict_started_at=1797931210 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=3 blobprojected=3 lintrefapi=6 lintlocal=7 lintprep=7 indexed=7 lint=16 earlyonmain=16 premerge=16 end=28exit 0 already on main
+09:20:42 #326006 run 50568316928.1: 216s head=62f7818e2ccf98ac9afbedf4ff24c8ca7d00574d dispatched_at=1797931025 verdict_started_at=1797931026 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=2 blobapi=2 blobready=2 lintlocal=3 lintprep=3 indexed=3 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=13 gmheadok=14 gmheadfetch=14 gmheadgot=95 gmfilelock=95 gmqueued=95 gmlead=125 gmleadreqs=10 gmleadrefs=142 gmleadlocal=1 gmslotfetch=142 gmslotlimit=60 gmslotfast=1 gmslotgot=149 gmleadslot=9 gmleadgh=0 gmghfetch=149 gmghfail=153 gmresult=216 gmres=ok merged=216 end=216exit 0 merged by git
+09:20:42 #326053 run 50569134627.1: 207s head=a33a91e9e745fcb34dedf318993c25dcc5b8fa77 dispatched_at=1797931034 verdict_started_at=1797931035 order_mode=use group commit: 2 merges fetch=52.666813493s build=.815010585s push=5.986759453s builder=index prefetch-delta ordinary-early=0s prebuilt=0 slot=12 requests=2 Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintlocal=3 lintprep=4 indexed=4 lint=6 orderstart=6 orderclear=6 reserve=6 premerge=7 gmheadok=7 gmheadfetch=7 gmheadgot=124 gmfilelock=124 gmqueued=125 gmlead=147 gmleadreqs=2 gmleadrefs=151 gmleadlocal=1 gmleadfile=1 gmleadgh=0 gmghfetch=189 gmghgot=200 gmleadfetch=200 gmleadpushed=207 gmleadok=2 gmleadrule=0 gmleadalone=0 gmleadkept=0 gmresult=207 gmres=ok merged=207 end=207exit 0 merged by git
+09:20:58 #326017 run 50568504417.1: 53s head=5d1377a414b39f0ac048d0e09c7656559c991a8d dispatched_at=1797931205 verdict_started_at=1797931205 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintrefapi=7 lintrecent=8 lintprep=8 indexed=9 lint=10 orderstart=10 orderunknown=53 end=53exit 1 
+    slot clean: 19 files, 3 MB, 0 leftover lock/tmp
+    waiting for an older checked writer on proofs/mo-320418.lean
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintrefapi=7 lintrecent=8 lintprep=8 indexed=9 lint=10 orderstart=10 orderunknown=53 end=53
+09:20:58 #326017 run 50568504417.1: worker failed before a decision, retained for retry
+09:21:15 #326007 run 50568315739.1: 81s head=f5217785b545682d09f4cedd07d99455d9ff93ca dispatched_at=1797931194 verdict_started_at=1797931194 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintrecent=8 lintprep=9 indexed=9 lint=16 orderstart=16 orderunknown=64 reserve=64 premerge=66 gmheadok=67 gmheadfetch=67 end=81exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintrefapi=8 lintrecent=8 lintprep=9 indexed=9 lint=16 orderstart=16 orderunknown=64 reserve=64 premerge=66 gmheadok=67 gmheadfetch=67 end=81
+09:21:15 #318846 run 50437619607.1: 86s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797931188 verdict_started_at=1797931189 order_mode=use  Tphases=pr=0 prquery=0 gitreadprobe=1 headfetchfail=8 refs=68 decide=69 blobapi=69 blobready=69 lintrecent=70 lintprep=71 indexed=71 lint=71 orderstart=71 orderclear=71 reserve=71 premerge=72 gmheadok=72 gmheadfetch=72 end=86exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'packfile'
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadprobe=1 headfetchfail=8 refs=68 decide=69 blobapi=69 blobready=69 lintrecent=70 lintprep=71 indexed=71 lint=71 orderstart=71 orderclear=71 reserve=71 premerge=72 gmheadok=72 gmheadfetch=72 end=86
+09:21:15 #326044 run 50569043799.1: 36s head=3c1c627004b217aa60f145f548ffa49ddb91f092 dispatched_at=1797931239 verdict_started_at=1797931239 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=7 orderstart=7 orderunknown=19 reserve=19 premerge=21 gmheadok=22 gmheadfetch=22 end=36exit 1 
+09:21:15 #326007 run 50568315739.1: worker failed before a decision, retained for retry
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=7 orderstart=7 orderunknown=19 reserve=19 premerge=21 gmheadok=22 gmheadfetch=22 end=36
+09:21:15 #318846 run 50437619607.1: worker failed before a decision, retained for retry
+09:21:15 #326044 run 50569043799.1: worker failed before a decision, retained for retry
+09:21:15 #326049 run 50569100081.1: 31s head=d0843ecf09c7419ef8a074a11222c638296240bd dispatched_at=1797931243 verdict_started_at=1797931244 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=6 lintrecent=7 lintprep=7 indexed=8 lint=16 orderstart=16 orderclear=16 reserve=16 premerge=17 gmheadok=18 gmheadfetch=18 end=31exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=6 lintrecent=7 lintprep=7 indexed=8 lint=16 orderstart=16 orderclear=16 reserve=16 premerge=17 gmheadok=18 gmheadfetch=18 end=31
+09:21:15 #326049 run 50569100081.1: worker failed before a decision, retained for retry
+09:21:18 #326008 run 50568315142.1: 18s head=4c555be93f98762575c52d7f303548aab6a411fe dispatched_at=1797931259 verdict_started_at=1797931260 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrecent=2 lintprep=3 indexed=3 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=14 gmheadok=15 gmheadfetch=15 end=18exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrecent=2 lintprep=3 indexed=3 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=14 gmheadok=15 gmheadfetch=15 end=18
+09:21:18 #326008 run 50568315142.1: worker failed before a decision, retained for retry
+09:21:33 #326016 run 50568319455.1: 16s head=0c8f23e9e5564d6849d30b66affd2b079d688aaa dispatched_at=1797931276 verdict_started_at=1797931277 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrefapi=6 lintrecent=6 lintprep=7 indexed=7 lint=16 orderstart=16 orderclear=16 end=16exit 1 
+    slot clean: 26 files, 3 MB, 0 leftover lock/tmp
+    waiting for an older checked writer on proofs/mo-290682.lean
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrefapi=6 lintrecent=6 lintprep=7 indexed=7 lint=16 orderstart=16 orderclear=16 end=16
+09:21:33 #326016 run 50568319455.1: worker failed before a decision, retained for retry
+09:21:40 #326009 run 50568316526.1: 23s head=cef340a9bec307f2a12380d5cbf805d746a9f8ef dispatched_at=1797931276 verdict_started_at=1797931277 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrecent=5 lintprep=6 indexed=6 lint=7 orderstart=7 orderclear=7 reserve=7 premerge=8 gmheadok=8 gmheadfetch=8 end=23exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrecent=5 lintprep=6 indexed=6 lint=7 orderstart=7 orderclear=7 reserve=7 premerge=8 gmheadok=8 gmheadfetch=8 end=23
+09:21:40 #326009 run 50568316526.1: worker failed before a decision, retained for retry
+09:21:40 #326054 run 50569159283.1: 23s head=2baa84ca52c364342e7a11065c0cd01e65fadf5a dispatched_at=1797931276 verdict_started_at=1797931277 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=5 lintprep=6 indexed=6 lint=8 orderstart=8 orderclear=8 reserve=8 premerge=10 gmheadok=11 gmheadfetch=11 end=23exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected flush after ref listing
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=5 lintprep=6 indexed=6 lint=8 orderstart=8 orderclear=8 reserve=8 premerge=10 gmheadok=11 gmheadfetch=11 end=23
+09:21:40 #326054 run 50569159283.1: worker failed before a decision, retained for retry
+09:21:46 #326014 run 50568480625.1: 29s head=0e9448c12877c8a65824ffa81f781c7805ddbfbc dispatched_at=1797931276 verdict_started_at=1797931277 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=14 orderstart=14 orderclear=14 reserve=14 premerge=16 gmheadok=17 gmheadfetch=17 end=29exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected flush after ref listing
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=14 orderstart=14 orderclear=14 reserve=14 premerge=16 gmheadok=17 gmheadfetch=17 end=29
+09:21:46 #326014 run 50568480625.1: worker failed before a decision, retained for retry
+09:22:01 #326059 run 50635543705.1: 27s head=9cce7cafaf5dd4796e6996aa775efbba6ec7bbf3 dispatched_at=1797931293 verdict_started_at=1797931294 order_mode=use  Tphases=pr=0 prquery=0 gitreadprobe=1 headfetchfail=7 refs=14 decide=15 blobapi=15 blobready=15 lintrefapi=19 lintrecent=19 lintprep=20 indexed=20 lint=21 orderstart=21 orderclear=22 reserve=22 premerge=23 gmheadok=24 gmheadfetch=24 end=27exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadprobe=1 headfetchfail=7 refs=14 decide=15 blobapi=15 blobready=15 lintrefapi=19 lintrecent=19 lintprep=20 indexed=20 lint=21 orderstart=21 orderclear=22 reserve=22 premerge=23 gmheadok=24 gmheadfetch=24 end=27
+09:22:01 #326059 run 50635543705.1: worker failed before a decision, retained for retry
+09:23:36 queue: 35 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+09:25:28 #326029 run 50568797725.1: 322s head=f54f394b98db450cb95c3d39e39c2a14e78e79e9 dispatched_at=1797931205 verdict_started_at=1797931206 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintrefapi=6 lintrecent=7 lintprep=7 indexed=7 lint=16 orderstart=16 orderunknown=52 reserve=52 premerge=54 gmheadok=55 gmheadfetch=55 gmheadgot=143 gmfilelock=143 gmqueued=143 gmresult=321 gmres=ok merged=321 end=322exit 0 merged by git
+09:25:28 #326058 run 50569356071.1: 430s head=04d7b68354823242b856be45f690e61c60bd7880 dispatched_at=1797931097 verdict_started_at=1797931098 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintrefapi=6 lintrecent=6 lintprep=7 indexed=7 lint=9 orderstart=9 orderclear=9 reserve=9 premerge=9 gmheadok=10 gmheadfetch=10 gmheadgot=112 gmfilelock=112 gmqueued=112 gmrefsfetch=227 gmrefsheads=5 gmrefsfail=230 gmlead=325 gmleadreqs=6 gmleadrefs=328 gmleadlocal=1 gmslotfetch=328 gmslotlimit=60 gmslotfast=1 gmslotgot=330 gmleadslot=4 gmleadgh=1 gmghfetch=330 gmghfail=336 gmlead=345 gmleadreqs=6 gmleadrefs=352 gmleadlocal=5 gmleadfile=0 gmleadgh=1 gmghfetch=352 gmghfail=355 gmresult=429 gmres=ok merged=429 end=430exit 0 merged by git
+09:25:28 #326051 run 50569263802.1: 339s head=da888b5e4fb3912b2e17d49ca8828e8fd8f30d5c dispatched_at=1797931188 verdict_started_at=1797931189 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=7 lintrecent=7 lintprep=8 indexed=8 lint=17 orderstart=17 orderunknown=69 reserve=69 premerge=71 gmheadok=71 gmheadfetch=71 gmheadgot=155 gmfilelock=155 gmqueued=155 gmresult=338 gmres=ok merged=338 end=339exit 0 merged by git
+09:25:28 #326055 run 50569170098.1: 247s head=1bb2743d203761aa0b8373700b29b6922517e7dd dispatched_at=1797931280 verdict_started_at=1797931281 order_mode=use  Tphases=pr=0 intake=0 intakefiles=0 refs=0 decide=0 blobintake=0 intakemain=0 lintprep=1 indexed=2 lint=3 orderstart=3 orderclear=3 reserve=3 premerge=5 gmfilelock=5 gmqueued=5 gmresult=246 gmres=ok merged=246 end=247exit 0 merged by git
+09:25:30 run 51019068862.1 (check-proof #334209): no artifact yet (try 1)
+09:25:31 #326020 run 50568538555.1: 326s head=3abfdb2504f9e0ff3f9116ff3d1c156ae3236766 dispatched_at=1797931205 verdict_started_at=1797931205 order_mode=use group commit: 4 merges fetch=62.852756479s build=.964623362s push=6.650154605s builder=group prefetch-delta slot-batch=4 ordinary-early=0s prebuilt=0 slot=7 requests=6 Tphases=pr=0 prquery=2 gitreadcontrol=3 headfetchfail=33 pathverified=34 projectedfiles=34 refs=34 decide=34 blobprojected=34 lintrefapi=37 lintrecent=38 lintprep=38 indexed=38 lint=47 orderstart=47 orderunknown=53 reserve=53 premerge=55 gmheadok=56 gmheadfetch=56 gmheadgot=98 gmfilelock=98 gmqueued=98 gmlead=252 gmleadreqs=6 gmleadrefs=252 gmleadlocal=1 gmslotfetch=252 gmslotlimit=60 gmslotfast=1 gmslotgot=256 gmleadslot=4 gmleadgh=1 gmghfetch=256 gmghgot=315 gmleadfetch=315 gmleadpushed=322 gmleadok=4 gmleadrule=2 gmleadalone=0 gmleadkept=0 gmresult=322 gmres=rule end=326exit 0 already on main
+09:25:31 #326050 run 50569358993.1: 287s head=e587ec165e96213b5007d2379aa3798aa53e5e79 dispatched_at=1797931243 verdict_started_at=1797931244 order_mode=use  Tphases=pr=0 prquery=0 gitreadcontrol=1 headfetchfail=7 pathverified=8 projectedfiles=8 refs=8 decide=8 blobprojected=8 lintrefapi=12 lintrecent=12 lintprep=12 indexed=13 lint=21 orderstart=21 orderclear=21 reserve=21 premerge=24 gmheadok=24 gmheadfetch=24 gmheadgot=70 gmfilelock=70 gmqueued=74 gmresult=283 gmres=rule end=287exit 0 already on main
+09:25:30 #105783 run b105783-12d60ead7b3c-r1797927484.3: held (tools/merger_hold.txt), review slot left available
+09:25:30 #109927 run b109927-42d743bbea98-r1797927421.3: held (tools/merger_hold.txt), review slot left available
+09:25:30 #156274 run b156274-ed543b48287a-r1797910847.3: held (tools/merger_hold.txt), review slot left available
+09:25:30 #161051 run b161051-a012dfb7afad-r1797927828.3: held (tools/merger_hold.txt), review slot left available
+09:25:44 #326028 run 50568804309.1: 4s head=3947c04b1ed42bcc4d60418c1505bf7912f48a0f dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=3 restnoverdict=4 end=4exit 1 
+    slot clean: 14 files, 81 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=3 refs=3 restnoverdict=4 end=4
+09:25:44 #326028 run 50568804309.1: worker failed before a decision, retained for retry
+09:25:44 #318846 run 50437619607.1: 12s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797931532 verdict_started_at=1797931532 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintmiss_stale=3 end=12exit 1 
+    slot clean: 16 files, 3 MB, 0 leftover lock/tmp
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintmiss_stale=3 end=12
+09:25:44 #318846 run 50437619607.1: worker failed before a decision, retained for retry
+09:25:44 #326038 run 50569016182.1: 4s head=cbe21bdc466f686cd13a7fedf2daf1ce7715b143 dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 restnoverdict=3 end=3exit 1 
+    slot clean: 11 files, 155 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 restnoverdict=3 end=3
+09:25:45 #326038 run 50569016182.1: worker failed before a decision, retained for retry
+09:25:46 #334529 run 51021292636.1: 16s head=e27ebdeff6e9426f16cf007677e6817973a3ef0e dispatched_at=1797931529 verdict_started_at=1797931530 order_mode=use  Tphases=pr=0 gitreadprobe=2 headfetchfail=11 refs=15 decide=15 lint=15 end=16exit 0 
+09:25:48 run 51019068862.1 (check-proof #334209): no artifact yet (try 2)
+09:26:07 #334520 run 51021099064.1: 37s head=39e41d57d6a364919898ee44bbcd0b24e557b359 dispatched_at=1797931529 verdict_started_at=1797931530 order_mode=use  Tphases=pr=0 gitreadcontrol=2 headfetchfail=32 refs=36 decide=36 lint=36 end=37exit 0 
+09:26:08 run 51019068862.1 (check-proof #334209): no artifact after 3 tries, left to the batch checker
+09:26:13 #326009 run 50568316526.1: 33s head=cef340a9bec307f2a12380d5cbf805d746a9f8ef dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=9 indexed=9 lint=11 orderstart=11 orderunknown=26 reserve=26 premerge=28 gmheadok=29 gmheadfetch=29 end=33exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=9 indexed=9 lint=11 orderstart=11 orderunknown=26 reserve=26 premerge=28 gmheadok=29 gmheadfetch=29 end=33
+09:26:13 #326009 run 50568316526.1: worker failed before a decision, retained for retry
+09:26:13 #326007 run 50568315739.1: 39s head=f5217785b545682d09f4cedd07d99455d9ff93ca dispatched_at=1797931534 verdict_started_at=1797931534 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=3 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=9 lintprep=10 indexed=10 lint=17 orderstart=17 orderunknown=32 reserve=32 premerge=34 gmheadok=34 gmheadfetch=34 end=39exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'packfile'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=3 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=9 lintprep=10 indexed=10 lint=17 orderstart=17 orderunknown=32 reserve=32 premerge=34 gmheadok=34 gmheadfetch=34 end=39
+09:26:13 #326007 run 50568315739.1: worker failed before a decision, retained for retry
+09:26:13 #326049 run 50569100081.1: 25s head=d0843ecf09c7419ef8a074a11222c638296240bd dispatched_at=1797931547 verdict_started_at=1797931548 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=4 lintrefapi=8 lintrecent=8 lintprep=9 indexed=9 lint=17 orderstart=17 orderunknown=18 reserve=18 premerge=20 gmheadok=21 gmheadfetch=21 end=25exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=3 refs=4 decide=4 blobapi=4 blobready=4 lintrefapi=8 lintrecent=8 lintprep=9 indexed=9 lint=17 orderstart=17 orderunknown=18 reserve=18 premerge=20 gmheadok=21 gmheadfetch=21 end=25
+09:26:13 #326049 run 50569100081.1: worker failed before a decision, retained for retry
+09:26:16 #326017 run 50568504417.1: 36s head=5d1377a414b39f0ac048d0e09c7656559c991a8d dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=9 indexed=10 lint=11 orderstart=11 ordersame=32 end=35exit 1 
+    slot clean: 11 files, 3 MB, 0 leftover lock/tmp
+    waiting for an older checked writer on proofs/mo-320418.lean
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=9 indexed=10 lint=11 orderstart=11 ordersame=32 end=35
+09:26:16 #326017 run 50568504417.1: worker failed before a decision, retained for retry
+09:26:22 #326054 run 50569159283.1: 13s head=2baa84ca52c364342e7a11065c0cd01e65fadf5a dispatched_at=1797931568 verdict_started_at=1797931569 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=3 lintprep=6 indexed=7 lintlive=7 end=13exit 1 
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=3 lintprep=6 indexed=7 lintlive=7 end=13
+09:26:22 #326054 run 50569159283.1: worker failed before a decision, retained for retry
+09:26:24 #326014 run 50568480625.1: 43s head=0e9448c12877c8a65824ffa81f781c7805ddbfbc dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrefapi=8 lintrecent=10 lintprep=11 indexed=12 lint=18 orderstart=18 ordersame=33 reserve=36 premerge=37 gmheadok=37 gmheadfetch=37 end=43exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrefapi=8 lintrecent=10 lintprep=11 indexed=12 lint=18 orderstart=18 ordersame=33 reserve=36 premerge=37 gmheadok=37 gmheadfetch=37 end=43
+09:26:24 #326014 run 50568480625.1: worker failed before a decision, retained for retry
+09:26:26 #326059 run 50635543705.1: 13s head=9cce7cafaf5dd4796e6996aa775efbba6ec7bbf3 dispatched_at=1797931573 verdict_started_at=1797931573 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=3 lintprep=9 indexed=9 lintlive=9 end=13exit 1 
+    slot clean: 26 files, 3 MB, 0 leftover lock/tmp
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=3 lintprep=9 indexed=9 lintlive=9 end=13
+09:26:26 #326059 run 50635543705.1: worker failed before a decision, retained for retry
+09:26:26 #326065 run 50569483018.1: 11s head=73626134fb2ee1134e02d9140ad7626f523ba5d2 dispatched_at=1797931574 verdict_started_at=1797931575 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=1 blobapi=1 blobready=2 lintmiss_lockbusy=3 lintprep=7 indexed=8 lintlive=8 end=11exit 1 
+    slot clean: 11 files, 3 MB, 0 leftover lock/tmp
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=1 blobapi=1 blobready=2 lintmiss_lockbusy=3 lintprep=7 indexed=8 lintlive=8 end=11
+09:26:26 #326065 run 50569483018.1: worker failed before a decision, retained for retry
+09:26:26 #326064 run 50569622916.1: 11s head=4138094c5beba2b484db477a04398a6b7616d266 dispatched_at=1797931574 verdict_started_at=1797931575 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintmiss_lockbusy=4 lintprep=8 indexed=8 lintlive=8 end=11exit 1 
+    slot clean: 26 files, 3 MB, 0 leftover lock/tmp
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintmiss_lockbusy=4 lintprep=8 indexed=8 lintlive=8 end=11
+09:26:26 #326064 run 50569622916.1: worker failed before a decision, retained for retry
+09:26:26 #334630 run 51021700839.1: 8s head=dde8f407407cc8ab3f80c684e93f846bcc153a8c dispatched_at=1797931577 verdict_started_at=1797931578 order_mode=use  Tphases=pr=0 gitreadcontrol=1 headfetchfail=5 refs=8 restnoverdict=8 end=8exit 1 
+    slot clean: 11 files, 3 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 gitreadcontrol=1 headfetchfail=5 refs=8 restnoverdict=8 end=8
+09:26:26 #334630 run 51021700839.1: worker failed before a decision, retained for retry
+09:26:29 #326076 run 50569930292.1: 2s head=9776f4da411b0eaab65826e8873b8c99bcb18148 dispatched_at=1797931587 verdict_started_at=1797931587 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 restnoverdict=2 end=2exit 1 
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 restnoverdict=2 end=2
+09:26:29 #326076 run 50569930292.1: worker failed before a decision, retained for retry
+09:26:37 #326079 run 50570031367.1: 10s head=b7c4b20badc7c3a3f56d791817ed1c735d056c3d dispatched_at=1797931587 verdict_started_at=1797931587 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=7 lintmiss_stale=7 end=10exit 1 
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrefapi=7 lintmiss_stale=7 end=10
+09:26:37 #326079 run 50570031367.1: worker failed before a decision, retained for retry
+09:26:41 #326081 run 50570111320.1: 13s head=243dacad90f02fe4834f1a389a1d9248aee62803 dispatched_at=1797931587 verdict_started_at=1797931588 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=2 blobprojected=2 lintrefapi=5 lintmiss_lockbusy=5 lintprep=8 indexed=9 lintlive=9 end=13exit 1 
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=2 blobprojected=2 lintrefapi=5 lintmiss_lockbusy=5 lintprep=8 indexed=9 lintlive=9 end=13
+09:26:41 #326081 run 50570111320.1: worker failed before a decision, retained for retry
+09:26:41 #326068 run 50569911378.1: 18s head=3f39123b78048a45b9fcc2a9868b6f6ce3f3f7f0 dispatched_at=1797931583 verdict_started_at=1797931583 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=5 lintremote=10 lintprep=11 indexed=11 lint=13 orderstart=13 orderclear=13 reserve=13 premerge=14 gmheadok=15 gmheadfetch=15 end=18exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=2 blobapi=2 blobready=3 lintmiss_lockbusy=5 lintremote=10 lintprep=11 indexed=11 lint=13 orderstart=13 orderclear=13 reserve=13 premerge=14 gmheadok=15 gmheadfetch=15 end=18
+09:26:41 #326068 run 50569911378.1: worker failed before a decision, retained for retry
+09:26:41 #326083 run 50570636274.1: 1s head=e5e4a97e36e4c667d4ce376a480c14b675efc735 dispatched_at=1797931599 verdict_started_at=1797931600 order_mode=use  Tphases=pr=0 prfallback=1 end=1exit 0 
+09:26:43 #326071 run 50569634271.1: 19s head=113d84dde3499f302f2a5d5f74b7d944d36b8b3b dispatched_at=1797931584 verdict_started_at=1797931584 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=1 blobapi=1 blobready=2 lintrefapi=5 lintmiss_lockbusy=5 lintremote=9 lintprep=11 indexed=11 lint=13 orderstart=13 orderclear=13 reserve=13 premerge=14 gmheadok=14 gmheadfetch=14 end=18exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=1 blobapi=1 blobready=2 lintrefapi=5 lintmiss_lockbusy=5 lintremote=9 lintprep=11 indexed=11 lint=13 orderstart=13 orderclear=13 reserve=13 premerge=14 gmheadok=14 gmheadfetch=14 end=18
+09:26:43 #326071 run 50569634271.1: worker failed before a decision, retained for retry
+09:26:43 #326082 run 50570076599.1: 13s head=dcf226f39330beb0db686440618685ac1b5db3e1 dispatched_at=1797931589 verdict_started_at=1797931590 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=2 blobapi=2 blobready=2 lintrefapi=5 lintmiss_lockbusy=5 lintprep=9 indexed=10 lintlive=10 end=13exit 1 
+    lint ran on a tree that is not live main's, and GitHub read failed or timed out for live main: no verdict, retried later
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 decide=2 blobapi=2 blobready=2 lintrefapi=5 lintmiss_lockbusy=5 lintprep=9 indexed=10 lintlive=10 end=13
+09:26:43 #326082 run 50570076599.1: worker failed before a decision, retained for retry
+09:27:36 #326080 run 50570069964.1: 69s head=45cd7af691efa10452f57dae1f46655521dab6e7 dispatched_at=1797931587 verdict_started_at=1797931587 order_mode=use  Tphases=pr=0 prquery=1 gitreadcontrol=2 headfetchfail=32 refs=39 decide=39 blobapi=39 blobready=40 lintrefapi=43 lintmiss_lockbusy=43 lintremote=56 lintprep=57 indexed=57 lint=65 earlyonmain=65 premerge=65 end=69exit 0 already on main
+09:28:42 #326044 run 50569043799.1: 177s head=3c1c627004b217aa60f145f548ffa49ddb91f092 dispatched_at=1797931545 verdict_started_at=1797931545 order_mode=use group commit: 2 merges fetch=5.415125613s build=.751892058s push=7.553869025s builder=group main=local slot-batch=4 ordinary-early=0s prebuilt=0 slot=1 requests=5 Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=21 reserve=21 premerge=22 gmheadok=23 gmheadfetch=23 gmheadgot=80 gmfilelock=80 gmqueued=80 gmrefsfetch=80 gmrefsheads=2 gmrefsfail=90 gmlead=163 gmleadreqs=5 gmleadrefs=163 gmmainlocal=164 gmleadlocal=1 gmslotfetch=164 gmslotlimit=60 gmslotfast=1 gmslotgot=168 gmleadslot=4 gmleadgh=0 gmleadfetch=168 gmleadpushed=177 gmleadok=2 gmleadrule=3 gmleadalone=0 gmleadkept=0 gmresult=177 gmres=ok merged=177 end=177exit 0 merged by git
+09:28:42 #326057 run 50569305579.1: 172s head=6ea6d096e43db213eb94693c0f31fc43cd0f83e8 dispatched_at=1797931549 verdict_started_at=1797931550 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=3 lintrefapi=7 lintrecent=7 lintprep=8 indexed=8 lint=10 orderstart=10 orderunknown=16 reserve=16 premerge=18 gmheadok=18 gmheadfetch=18 gmheadgot=125 gmfilelock=125 gmqueued=125 gmresult=172 gmres=ok merged=172 end=172exit 0 merged by git
+09:28:44 #326008 run 50568315142.1: 189s head=4c555be93f98762575c52d7f303548aab6a411fe dispatched_at=1797931534 verdict_started_at=1797931535 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 pathverified=1 projectedfiles=1 refs=1 decide=1 blobprojected=1 lintrefapi=5 lintrecent=6 lintprep=7 indexed=8 lint=16 orderstart=16 orderunknown=31 reserve=31 premerge=33 gmheadok=33 gmheadfetch=33 gmheadgot=113 gmfilelock=113 gmqueued=113 gmresult=187 gmres=rule end=189exit 0 already on main
+09:28:44 #326056 run 50569180508.1: 176s head=df2cf9d45dd3b2fc91254cb274cadbc5af080c2d dispatched_at=1797931548 verdict_started_at=1797931548 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 refs=3 decide=4 blobapi=4 blobready=4 lintrefapi=8 lintrecent=8 lintprep=9 indexed=9 lint=11 orderstart=11 orderunknown=18 reserve=18 premerge=20 gmheadok=20 gmheadfetch=20 gmheadgot=136 gmfilelock=136 gmqueued=144 gmresult=174 gmres=rule end=176exit 0 already on main
+09:28:44 #326031 run 50568885965.1: 184s head=e2121a5852deef14285055ef856b6f5f9f389b95 dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=5 projectedfiles=5 refs=5 decide=5 blobprojected=5 lintrefapi=9 lintrecent=10 lintprep=11 indexed=11 lint=20 orderstart=20 orderunknown=26 reserve=26 premerge=28 gmheadok=28 gmheadfetch=28 gmheadgot=88 gmfilelock=88 gmqueued=88 gmresult=182 gmres=rule end=184exit 0 already on main
+09:28:46 #326032 run 50568734026.1: 186s head=c5fa8a509f79641dd4323bad1c579ec385e74113 dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrefapi=8 lintrecent=10 lintprep=11 indexed=11 lint=20 orderstart=20 ordersame=185 postorderonmain=185 premerge=186 end=186exit 0 already on main
+09:28:49 #326016 run 50568319455.1: 189s head=0c8f23e9e5564d6849d30b66affd2b079d688aaa dispatched_at=1797931540 verdict_started_at=1797931540 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrefapi=7 lintrecent=8 lintprep=9 indexed=10 lint=18 orderstart=18 ordersame=185 postorderonmain=186 premerge=186 end=189exit 0 already on main
+09:29:12 queue: 35 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+09:29:20 #334130 run 51021954117.1: 37s head=c681c1085405799b6bdde25437f1580c99a14d80 dispatched_at=1797931723 verdict_started_at=1797931723 order_mode=use  Tphases=pr=0 headfetchfail=32 gitreadcontrol=32 refs=36 decide=36 lint=36 end=37exit 0 
+09:29:24 #334640 run 51022218031.1: 38s head=0f32ceff37db3e888b583ad54e1de9376528bdfa dispatched_at=1797931726 verdict_started_at=1797931726 order_mode=use  Tphases=pr=0 headfetchfail=32 gitreadcontrol=32 refs=36 decide=36 lint=36 end=38exit 0 
+09:29:26 #318846 run 50437619607.1: 40s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797931726 verdict_started_at=1797931726 order_mode=use  Tphases=pr=0 prquery=1 headfetchfail=32 gitreadreskip=32 refs=32 decide=33 blobapi=33 blobready=33 lintrefapi=37 lintmiss_stale=37 end=40exit 1 
+    slot clean: 29 files, 155 MB, 0 leftover lock/tmp
+    Tphases=pr=0 prquery=1 headfetchfail=32 gitreadreskip=32 refs=32 decide=33 blobapi=33 blobready=33 lintrefapi=37 lintmiss_stale=37 end=40
+09:29:26 #318846 run 50437619607.1: worker failed before a decision, retained for retry
+09:29:30 #334637 run 51022180327.1: 4s head=32e143438d60f23a705e94cd375b62ba7100e37c dispatched_at=1797931765 verdict_started_at=1797931766 order_mode=use  Tphases=pr=0 gitreadskip=1 refs=2 decide=2 lint=2 end=4exit 0 
+09:29:30 #105783 run b105783-12d60ead7b3c-r1797927484.3: held (tools/merger_hold.txt), review slot left available
+09:29:30 #109927 run b109927-42d743bbea98-r1797927421.3: held (tools/merger_hold.txt), review slot left available
+09:29:30 #156274 run b156274-ed543b48287a-r1797910847.3: held (tools/merger_hold.txt), review slot left available
+09:29:30 #161051 run b161051-a012dfb7afad-r1797927828.3: held (tools/merger_hold.txt), review slot left available
+09:29:32 #334645 run 51022371224.1: 4s head=5f4ee37090ef7d1020f66d7fb52e8842fb83ab30 dispatched_at=1797931767 verdict_started_at=1797931768 order_mode=use  Tphases=pr=0 gitreadskip=1 refs=2 decide=2 lint=2 end=4exit 0 
+09:29:36 #334635 run 51022372197.1: 12s head=7d03753df83c1b932a2dec425c2bf0de93a74ad7 dispatched_at=1797931763 verdict_started_at=1797931764 order_mode=use  Tphases=pr=0 gitreadprobe=1 headfetchfail=4 refs=11 decide=11 lint=11 end=12exit 0 
+09:29:44 #210021 run b210021-60ef229fe75c.3: 14s head=60ef229fe75c921297cd8d36baa5251b28e54c5b dispatched_at=1797931770 verdict_started_at=1797931770 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=3 lintmiss_stale=4 lintremote=7 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 reserve=9 premerge=10 gmheadok=11 gmheadfetch=11 end=14exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=2 decide=3 blobapi=3 blobready=3 lintmiss_stale=4 lintremote=7 lintprep=8 indexed=9 lint=9 orderstart=9 orderclear=9 reserve=9 premerge=10 gmheadok=11 gmheadfetch=11 end=14
+09:29:44 #210021 run b210021-60ef229fe75c.3: worker failed before a decision, retained for retry
+09:30:37 #326059 run 50635543705.1: 52s head=9cce7cafaf5dd4796e6996aa775efbba6ec7bbf3 dispatched_at=1797931785 verdict_started_at=1797931785 order_mode=use  Tphases=pr=0 prquery=1 headfetchfail=31 gitreadreskip=31 refs=32 decide=32 blobapi=32 blobready=34 lintrefapi=37 lintlocal=38 lintprep=38 indexed=39 lint=40 orderstart=40 orderclear=40 reserve=40 premerge=43 gmheadok=43 gmheadfetch=43 end=52exit 1 
+    error: RPC failed; HTTP 429 curl 22 The requested URL returned error: 429
+    fatal: expected 'acknowledgments'
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 headfetchfail=31 gitreadreskip=31 refs=32 decide=32 blobapi=32 blobready=34 lintrefapi=37 lintlocal=38 lintprep=38 indexed=39 lint=40 orderstart=40 orderclear=40 reserve=40 premerge=43 gmheadok=43 gmheadfetch=43 end=52
+09:30:37 #326059 run 50635543705.1: worker failed before a decision, retained for retry
+09:30:44 #334639 run 51022479990.1: 4s head=a7db504fd9c6a9bd0d8b49eb809a1577dd5dee50 dispatched_at=1797931838 verdict_started_at=1797931839 order_mode=use  Tphases=pr=0 gitreadskip=2 refs=3 decide=3 lint=3 end=4exit 0 
+09:30:47 #334642 run 51022523703.1: 6s head=1bed8d3a1349c596cc7f715ff8558c93b25a6aa8 dispatched_at=1797931840 verdict_started_at=1797931841 order_mode=use  Tphases=pr=0 gitreadskip=4 refs=5 decide=5 lint=5 end=6exit 0 
+09:30:48 #334644 run 51022650027.1: 7s head=84db47c46b8b614ba49bbaccde36af793d4d105f dispatched_at=1797931840 verdict_started_at=1797931841 order_mode=use  Tphases=pr=0 gitreadskip=4 refs=5 decide=5 lint=5 end=7exit 0 
+09:30:55 #334640 run 51022534633.1: 14s head=0f32ceff37db3e888b583ad54e1de9376528bdfa dispatched_at=1797931840 verdict_started_at=1797931841 order_mode=use  Tphases=pr=0 gitreadcontrol=4 headfetchfail=8 refs=12 decide=12 lint=12 end=14exit 0 
+09:30:56 #326081 run 50570111320.1: 10s head=243dacad90f02fe4834f1a389a1d9248aee62803 dispatched_at=1797931845 verdict_started_at=1797931846 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintrefapi=7 lintlocal=8 lintprep=9 indexed=9 lint=9 end=10exit 0 
+09:31:00 #326079 run 50570031367.1: 19s head=b7c4b20badc7c3a3f56d791817ed1c735d056c3d dispatched_at=1797931840 verdict_started_at=1797931841 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintlocal=9 lintprep=12 indexed=12 lint=12 orderstart=12 orderunknown=12 reserve=12 premerge=15 gmheadok=16 gmheadfetch=16 end=19exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 refs=5 decide=5 blobapi=5 blobready=6 lintlocal=9 lintprep=12 indexed=12 lint=12 orderstart=12 orderunknown=12 reserve=12 premerge=15 gmheadok=16 gmheadfetch=16 end=19
+09:31:00 #326079 run 50570031367.1: worker failed before a decision, retained for retry
+09:31:01 #326068 run 50569911378.1: 20s head=3f39123b78048a45b9fcc2a9868b6f6ce3f3f7f0 dispatched_at=1797931840 verdict_started_at=1797931841 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=4 refs=4 decide=5 blobapi=5 blobready=6 lintrefapi=9 lintlocal=11 lintprep=12 indexed=13 lint=14 orderstart=14 orderclear=14 reserve=15 premerge=16 gmheadok=17 gmheadfetch=17 end=20exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=4 refs=4 decide=5 blobapi=5 blobready=6 lintrefapi=9 lintlocal=11 lintprep=12 indexed=13 lint=14 orderstart=14 orderclear=14 reserve=15 premerge=16 gmheadok=17 gmheadfetch=17 end=20
+09:31:01 #326068 run 50569911378.1: worker failed before a decision, retained for retry
+09:31:47 #326087 run 50571041184.1: 2s head=80aee410be3e186bbeee1bb8e7918a3c4533f939 dispatched_at=1797931905 verdict_started_at=1797931905 order_mode=use  Tphases=pr=0 prfallback=1 end=2exit 0 
+09:32:35 #326088 run 50570314609.1: 46s head=744c845e8d926458cfd6eb5a78fa8c011977e76b dispatched_at=1797931908 verdict_started_at=1797931909 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=5 lintprep=36 indexed=36 lint=37 orderstart=37 orderclear=37 reserve=37 premerge=40 gmheadok=40 gmheadfetch=40 end=46exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=5 lintprep=36 indexed=36 lint=37 orderstart=37 orderclear=37 reserve=37 premerge=40 gmheadok=40 gmheadfetch=40 end=46
+09:32:36 #326088 run 50570314609.1: worker failed before a decision, retained for retry
+09:33:15 #326009 run 50568316526.1: 269s head=cef340a9bec307f2a12380d5cbf805d746a9f8ef dispatched_at=1797931726 verdict_started_at=1797931726 order_mode=use group commit: 4 merges fetch=7.911884768s build=1.102913545s push=62.563262168s builder=group prefetch-delta ordinary-early=0s prebuilt=0 slot=4 requests=4 Tphases=pr=0 prquery=1 headfetchfail=32 pathverified=33 projectedfiles=33 refs=33 decide=33 blobprojected=33 lintrefapi=37 lintrecent=37 lintprep=38 indexed=38 lint=39 orderstart=39 orderclear=39 reserve=39 premerge=42 gmheadok=42 gmheadfetch=42 gmheadgot=124 gmfilelock=124 gmqueued=124 gmrefsfetch=124 gmrefsheads=2 gmrefsfail=128 gmlead=175 gmleadreqs=4 gmleadrefs=175 gmleadlocal=1 gmslotfetch=175 gmslotlimit=60 gmslotfast=1 gmslotgot=179 gmleadslot=3 gmleadgh=0 gmghfetch=179 gmghfail=186 gmlead=197 gmleadreqs=4 gmleadrefs=202 gmleadlocal=4 gmleadfile=0 gmleadgh=0 gmghfetch=202 gmghgot=205 gmleadfetch=205 gmleadpushed=268 gmleadok=4 gmleadrule=0 gmleadalone=0 gmleadkept=0 gmresult=268 gmres=ok merged=268 end=269exit 0 merged by git
+09:33:15 #326014 run 50568480625.1: 267s head=0e9448c12877c8a65824ffa81f781c7805ddbfbc dispatched_at=1797931727 verdict_started_at=1797931728 order_mode=use  Tphases=pr=0 prquery=0 headfetchfail=31 pathverified=32 projectedfiles=32 refs=32 decide=32 blobprojected=32 lintrefapi=36 lintrecent=36 lintprep=37 indexed=37 lint=43 orderstart=43 orderclear=43 reserve=43 premerge=44 gmheadok=45 gmheadfetch=45 gmheadgot=151 gmfilelock=151 gmqueued=151 gmresult=267 gmres=ok merged=267 end=267exit 0 merged by git
+09:33:19 #326054 run 50569159283.1: 220s head=2baa84ca52c364342e7a11065c0cd01e65fadf5a dispatched_at=1797931777 verdict_started_at=1797931778 order_mode=use  Tphases=pr=0 prquery=0 headfetchfail=4 refs=8 decide=8 blobapi=8 blobready=9 lintrecent=10 lintprep=10 indexed=11 lint=12 orderstart=12 orderclear=12 reserve=12 premerge=13 gmheadok=13 gmheadfetch=13 gmheadgot=115 gmfilelock=115 gmqueued=115 gmresult=220 gmres=ok merged=220 end=220exit 0 merged by git
+09:33:19 #318846 run 50437619607.1: 135s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797931863 verdict_started_at=1797931864 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=5 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=61 reserve=61 premerge=62 gmheadok=63 gmheadfetch=63 gmheadgot=135 end=135exit 1 
+    slot clean: 21 files, 3 MB, 0 leftover lock/tmp
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 decide=3 blobapi=3 blobready=4 lintlocal=5 lintprep=8 indexed=8 lint=8 orderstart=8 orderunknown=61 reserve=61 premerge=62 gmheadok=63 gmheadfetch=63 gmheadgot=135 end=135
+09:33:19 #318846 run 50437619607.1: worker failed before a decision, retained for retry
+09:33:19 #326049 run 50569100081.1: 226s head=d0843ecf09c7419ef8a074a11222c638296240bd dispatched_at=1797931772 verdict_started_at=1797931773 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintrecent=3 lintprep=4 indexed=4 lint=13 orderstart=13 orderclear=13 reserve=13 premerge=13 gmheadok=14 gmheadfetch=14 gmheadgot=100 gmfilelock=100 gmqueued=101 gmresult=226 gmres=ok merged=226 end=226exit 0 merged by git
+09:33:20 #326007 run 50568315739.1: 136s head=f5217785b545682d09f4cedd07d99455d9ff93ca dispatched_at=1797931863 verdict_started_at=1797931864 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=4 decide=4 blobapi=4 blobready=5 lintlocal=7 lintprep=8 indexed=9 lint=16 orderstart=16 ordersame=132 postorderonmain=133 premerge=133 end=136exit 0 already on main
+09:33:21 #326017 run 50568504417.1: 270s head=5d1377a414b39f0ac048d0e09c7656559c991a8d dispatched_at=1797931730 verdict_started_at=1797931731 order_mode=use  Tphases=pr=0 intake=0 intakefiles=0 refs=0 decide=1 blobintake=1 intakemain=1 lintprep=1 indexed=1 lint=2 orderstart=2 ordersame=265 postorderonmain=266 premerge=266 prquery=269 intakelive=269 end=270exit 0 already on main
+09:33:50 #334650 run 51023008056.1: 35s head=2837a5828f907d3d070ffed13f6c0aba21c28b84 dispatched_at=1797931994 verdict_started_at=1797931995 order_mode=use  Tphases=pr=0 gitreadcontrol=1 headfetchfail=31 refs=33 decide=33 lint=33 end=35exit 0 
+09:34:43 queue: 35 runs still held for a flagged statement (nothing changed on main since their hold), not dispatched
+09:34:50 #326097 run 50571157021.1: 89s head=2c23e00adfb586a3c276bfee46408f6785645ba6 dispatched_at=1797932000 verdict_started_at=1797932001 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=5 lintrecent=6 lintprep=7 indexed=8 lint=12 orderstart=12 orderunknown=84 reserve=85 premerge=85 gmheadok=86 gmheadfetch=86 end=89exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=5 lintrecent=6 lintprep=7 indexed=8 lint=12 orderstart=12 orderunknown=84 reserve=85 premerge=85 gmheadok=86 gmheadfetch=86 end=89
+09:34:50 #326097 run 50571157021.1: worker failed before a decision, retained for retry
+09:34:50 #326099 run 50571103363.1: 87s head=5bfe6a5280dc5571c8905eaad55b18f5bd9b908f dispatched_at=1797932002 verdict_started_at=1797932003 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrecent=6 lintprep=6 indexed=7 lint=9 orderstart=9 orderunknown=82 reserve=82 premerge=83 gmheadok=84 gmheadfetch=84 end=87exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=4 lintrecent=6 lintprep=6 indexed=7 lint=9 orderstart=9 orderunknown=82 reserve=82 premerge=83 gmheadok=84 gmheadfetch=84 end=87
+09:34:50 #326099 run 50571103363.1: worker failed before a decision, retained for retry
+09:34:51 #326096 run 50571189874.1: 89s head=5b074967436c44c3f1faa3f4571bcaa7210db1be dispatched_at=1797932000 verdict_started_at=1797932001 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=5 lintrecent=6 lintprep=8 indexed=8 lint=16 orderstart=16 orderunknown=84 reserve=84 premerge=85 gmheadok=86 gmheadfetch=86 end=89exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=4 blobprojected=5 lintrecent=6 lintprep=8 indexed=8 lint=16 orderstart=16 orderunknown=84 reserve=84 premerge=85 gmheadok=86 gmheadfetch=86 end=89
+09:34:51 #326096 run 50571189874.1: worker failed before a decision, retained for retry
+09:34:51 #326101 run 50571209197.1: 86s head=76874a79dce52c83c2ae9543c75673fd35ed31f9 dispatched_at=1797932004 verdict_started_at=1797932005 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintrecent=4 lintprep=5 indexed=5 lint=8 orderstart=8 orderunknown=80 reserve=80 premerge=82 gmheadok=83 gmheadfetch=83 end=86exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=2 pathverified=3 projectedfiles=3 refs=3 decide=3 blobprojected=3 lintrecent=4 lintprep=5 indexed=5 lint=8 orderstart=8 orderunknown=80 reserve=80 premerge=82 gmheadok=83 gmheadfetch=83 end=86
+09:34:51 #326101 run 50571209197.1: worker failed before a decision, retained for retry
+09:34:51 #326103 run 50571279858.1: 60s head=9fdc960a5c36e9e2caec135f13415dd5724ee641 dispatched_at=1797932031 verdict_started_at=1797932031 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=10 refs=11 decide=11 blobapi=11 blobready=12 lintrecent=12 lintprep=14 indexed=14 lint=14 orderstart=14 orderunknown=54 reserve=55 premerge=56 gmheadok=57 gmheadfetch=57 end=60exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=10 refs=11 decide=11 blobapi=11 blobready=12 lintrecent=12 lintprep=14 indexed=14 lint=14 orderstart=14 orderunknown=54 reserve=55 premerge=56 gmheadok=57 gmheadfetch=57 end=60
+09:34:51 #326103 run 50571279858.1: worker failed before a decision, retained for retry
+09:34:52 #326098 run 50571229653.1: 91s head=c920e41a46526a8ff4b4e58d5a2bd6996abdedd7 dispatched_at=1797932000 verdict_started_at=1797932001 order_mode=use  Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrecent=6 lintprep=7 indexed=7 lint=11 orderstart=11 orderunknown=84 reserve=84 premerge=87 gmheadok=88 gmheadfetch=88 end=91exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=2 gitreadskip=3 pathverified=4 projectedfiles=4 refs=4 decide=5 blobprojected=5 lintrecent=6 lintprep=7 indexed=7 lint=11 orderstart=11 orderunknown=84 reserve=84 premerge=87 gmheadok=88 gmheadfetch=88 end=91
+09:34:52 #326098 run 50571229653.1: worker failed before a decision, retained for retry
+09:35:14 #334662 run 51023425221.1: 19s head=e57dbaa460ab9f284b5036758391e941412438de dispatched_at=1797932094 verdict_started_at=1797932095 order_mode=use  Tphases=pr=1 headfetchfail=10 refs=17 decide=17 lint=17 end=19exit 0 
+09:35:28 #334654 run 51023470290.1: 35s head=dbddd54a35ff216916030967ad12fe843066e712 dispatched_at=1797932091 verdict_started_at=1797932093 order_mode=use  Tphases=pr=0 headfetchfail=32 gitreadreskip=32 refs=33 decide=33 lint=33 end=35exit 0 
+09:35:29 #334661 run 51023402933.1: 36s head=172353be8c77ca7e41980e24caf8e5b61c5d352e dispatched_at=1797932092 verdict_started_at=1797932093 order_mode=use  Tphases=pr=0 headfetchfail=34 gitreadreskip=34 refs=34 decide=34 lint=34 end=36exit 0 
+09:35:29 #334659 run 51023361757.1: 36s head=11e7bbd1c1a94e753299ed4476f3efbffe08fb34 dispatched_at=1797932092 verdict_started_at=1797932093 order_mode=use  Tphases=pr=0 headfetchfail=34 gitreadreskip=34 refs=35 decide=35 lint=35 end=36exit 0 
+09:35:29 #334658 run 51023341979.1: 36s head=395745e60e99e60365f31730f65d4655faa9e82c dispatched_at=1797932092 verdict_started_at=1797932093 order_mode=use  Tphases=pr=0 headfetchfail=34 gitreadreskip=34 refs=35 decide=35 lint=35 end=36exit 0 
+09:35:30 #334663 run 51023447546.1: 35s head=a3e97cd68b8852c4cd8ac5a27ac3be3a6107627a dispatched_at=1797932094 verdict_started_at=1797932095 order_mode=use  Tphases=pr=0 headfetchfail=31 gitreadreskip=31 refs=32 decide=32 lint=32 end=34exit 0 
+09:35:30 #105783 run b105783-12d60ead7b3c-r1797927484.3: held (tools/merger_hold.txt), review slot left available
+09:35:30 #109927 run b109927-42d743bbea98-r1797927421.3: held (tools/merger_hold.txt), review slot left available
+09:35:30 #156274 run b156274-ed543b48287a-r1797910847.3: held (tools/merger_hold.txt), review slot left available
+09:35:30 #161051 run b161051-a012dfb7afad-r1797927828.3: held (tools/merger_hold.txt), review slot left available
+09:35:34 #326104 run 50571411481.1: 3s head=60a45796595f4a08f03e5e6ae5198a85ce8ca33b dispatched_at=1797932130 verdict_started_at=1797932131 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 restnoverdict=3 end=3exit 1 
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=2 refs=3 restnoverdict=3 end=3
+09:35:34 #326104 run 50571411481.1: worker failed before a decision, retained for retry
+09:35:51 #334665 run 51023468842.1: 33s head=25f082a95acfedf985d2dbd4ba3e25dd0e5ac39f dispatched_at=1797932117 verdict_started_at=1797932118 order_mode=use  Tphases=pr=0 headfetchfail=31 gitreadreskip=31 refs=32 decide=32 lint=32 end=33exit 0 
+09:36:10 #326107 run 50571417557.1: 17s head=15930e0108b6790c5a093dff83125b1f687b1a66 dispatched_at=1797932151 verdict_started_at=1797932152 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 pathverified=2 projectedfiles=2 refs=2 decide=2 blobprojected=2 lintlocal=4 lintprep=5 indexed=5 lint=8 earlyonmain=8 premerge=8 end=17exit 0 already on main
+09:36:11 #334666 run 51023498369.1: 41s head=3d6c6a3524e59c7fc724a6d0b0070fe3d4a0db84 dispatched_at=1797932129 verdict_started_at=1797932130 order_mode=use  Tphases=pr=0 gitreadprobe=2 headfetchfail=32 refs=40 decide=40 lint=40 end=41exit 0 
+09:36:13 #334639 run 51023689584.1: 2s head=a7db504fd9c6a9bd0d8b49eb809a1577dd5dee50 dispatched_at=1797932170 verdict_started_at=1797932171 order_mode=use  Tphases=pr=0 gitreadskip=1 refs=2 decide=2 lint=2 end=2exit 0 
+09:36:15 #326028 run 50568804309.1: 2s head=3947c04b1ed42bcc4d60418c1505bf7912f48a0f dispatched_at=1797932172 verdict_started_at=1797932173 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 restnoverdict=2 end=2exit 1 
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 restnoverdict=2 end=2
+09:36:15 #326028 run 50568804309.1: worker failed before a decision, retained for retry
+09:36:16 #326038 run 50569016182.1: 1s head=cbe21bdc466f686cd13a7fedf2daf1ce7715b143 dispatched_at=1797932174 verdict_started_at=1797932175 order_mode=use  Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 restnoverdict=1 end=1exit 1 
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 prquery=0 gitreadskip=1 refs=1 restnoverdict=1 end=1
+09:36:17 #326038 run 50569016182.1: worker failed before a decision, retained for retry
+09:37:28 #318846 run 50437619607.1: 117s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797932130 verdict_started_at=1797932131 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintlocal=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderunknown=39 reserve=39 premerge=42 gmheadok=43 gmheadfetch=43 gmheadgot=115 end=117exit 1 
+    git merge (1): head: confirmed by the API
+    the file is not in the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=3 lintlocal=4 lintprep=6 indexed=6 lint=6 orderstart=6 orderunknown=39 reserve=39 premerge=42 gmheadok=43 gmheadfetch=43 gmheadgot=115 end=117
+09:37:28 #318846 run 50437619607.1: worker failed before a decision, retained for retry
+09:37:44 #334630 run 51021700839.1: 12s head=dde8f407407cc8ab3f80c684e93f846bcc153a8c dispatched_at=1797932251 verdict_started_at=1797932252 order_mode=use  Tphases=pr=0 gitreadcontrol=1 headfetchfail=5 refs=11 restnoverdict=12 end=12exit 1 
+    slot clean: 49 files, 117 MB, 0 leftover lock/tmp
+    file list read through the REST API (merge base, not main): no verdict, retried later
+    Tphases=pr=0 gitreadcontrol=1 headfetchfail=5 refs=11 restnoverdict=12 end=12
+09:37:44 #334630 run 51021700839.1: worker failed before a decision, retained for retry
+09:37:58 #334668 run 51023984072.1: 13s head=971795661d3ba10ac22045cc2860531396a469ed dispatched_at=1797932264 verdict_started_at=1797932265 order_mode=use  Tphases=pr=0 gitreadprobe=1 headfetchfail=4 refs=11 decide=11 lint=11 end=13exit 0 
+09:38:15 #318846 run 50437619607.1: 15s head=68a78174899b2b4146d36a5009d61d83c5a0ce2b dispatched_at=1797932280 verdict_started_at=1797932280 order_mode=use  Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintrefapi=6 lintrecent=6 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 reserve=8 premerge=10 gmheadok=10 gmheadfetch=10 end=15exit 1 
+    git merge (1): raping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service).
+    fatal: unable to access 'https://github.com/lefttosolve2/open-math-agents/': The requested URL returned error: 429
+    cannot fetch the head
+    Tphases=pr=0 prquery=1 gitreadskip=1 refs=2 decide=2 blobapi=2 blobready=2 lintrefapi=6 lintrecent=6 lintprep=7 indexed=8 lint=8 orderstart=8 orderclear=8 reserve=8 premerge=10 gmheadok=10 gmheadfetch=10 end=15
+09:38:15 #318846 run 50437619607.1: worker failed before a decision, retained for retry
