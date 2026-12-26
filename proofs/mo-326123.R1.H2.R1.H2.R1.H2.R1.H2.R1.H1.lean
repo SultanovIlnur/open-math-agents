@@ -3,6 +3,7 @@ import OMAReductions.R_mo_326123_R1_H2_R1_H2_R1_H2_R1_H2_R1
 -- Step mo-326123.R1.H2.R1.H2.R1.H2.R1.H2.R1.H1: finite check. Every p in the window with p % 8 = 3 has the form 600003 + 8 i with
 -- i < 50000; for each one the kernel evaluates 2 ^ ((p - 1) / 2) mod p ^ 4 by binary
 -- exponentiation (pm, proved equal to b ^ e % m) and finds it is not p ^ 4 - 1.
+-- Credit: @bigdegenenergy
 
 namespace OMA.MO326123Cert4
 
