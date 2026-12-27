@@ -1,5 +1,7 @@
 import OMAReductions.R_mo_198749_R1_H2_R1_H3_R1_H3_R1_H3_R1_H3_R1_H3_R1_H3_R1_H3_R1_H3_R1_H3_R1
 
+-- Credit: @bigdegenenergy
+
 -- Step: two checker lemmas. Chunking: index i < n sits at offset i % B of chunk i / B, and that
 -- chunk index is below (n + B - 1) / B. Primality: a composite p >= 2 has its least factor d with
 -- 2 <= d and d * d <= p, so d <= sqrt p and p % d = 0, which the check excludes.
